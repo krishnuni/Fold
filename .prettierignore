@@ -1,0 +1,5 @@
+src/vendor
+dist
+node_modules
+examples
+package-lock.json
